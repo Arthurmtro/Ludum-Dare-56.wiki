@@ -23,3 +23,5 @@
 - Procedural stuff (based on input (music, enemies)) (Jose, Arthur)
 
 - Think about game design (what enemies, what characters (?)) (Mohammed)
+
+![image](https://github.com/user-attachments/assets/1c3d6722-4d00-420d-b64b-2985610a0139)
