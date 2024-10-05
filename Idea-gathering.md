@@ -23,5 +23,3 @@
 - Procedural stuff (based on input (music, enemies)
 
 - Think about game design (what enemies, what characters (?))
-
-## Gameplay
