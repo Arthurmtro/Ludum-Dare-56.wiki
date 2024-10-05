@@ -14,12 +14,12 @@
 - Enemies: Bacteria 
 
 ## Tasks
-- Designs (Characters, Enemies, UI elements)
+- Designs (Characters, Enemies, UI elements) (Arthur)
 - UI (menu, user flows)
-- Player (move, attack)
-- Enemies (ranged, close)
+- Player (move, attack) (Damien)
+- Enemies (ranged, close) (Jose)
 - Spawner
 - Mods / Modifiers
-- Procedural stuff (based on input (music, enemies)
+- Procedural stuff (based on input (music, enemies)) (Jose, Arthur)
 
-- Think about game design (what enemies, what characters (?))
+- Think about game design (what enemies, what characters (?)) (Mohammed)
