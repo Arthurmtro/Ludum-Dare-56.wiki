@@ -1,6 +1,27 @@
-## Civilization Simulator
+# Wave survivor game
 
-World box inspired
+## Inspirations:
+- vampire survivor
+- Brotato
 
-You have a population with a lot of tiny creatures
-The game focus on places you click
+## Throwns idea
+- Mods (stats increases)
+- Different characters
+- Adapt to the music
+- Boss
+- Procedural based on (music?, mods)
+- Hand drawing art -> Unity animations (?)
+- Enemies: Bacteria 
+
+## Tasks
+- Designs (Characters, Enemies, UI elements)
+- UI (menu, user flows)
+- Player (move, attack)
+- Enemies (ranged, close)
+- Spawner
+- Mods / Modifiers
+- Procedural stuff (based on input (music, enemies)
+
+- Think about game design (what enemies, what characters (?))
+
+## Gameplay
